@@ -1,0 +1,83 @@
+body{
+font-family:sans-serif;
+margin:20px;
+}
+
+h1{
+text-align:center;
+}
+
+.container{
+display:flex;
+justify-content:center;
+align-items:flex-start;
+gap:30px;
+}
+
+.center-area{
+display:flex;
+align-items:center;
+justify-content:center;
+height:500px;
+}
+
+button{
+width:120px;
+padding:12px;
+font-size:16px;
+cursor:pointer;
+}
+
+.bingo-card{
+border-collapse:collapse;
+}
+
+.bingo-card td{
+width:120px;
+height:80px;
+border:1px solid #333;
+text-align:center;
+vertical-align:middle;
+font-size:14px;
+padding:5px;
+cursor:pointer;
+position:relative;
+word-break:break-word;
+}
+
+.free-cell{
+background:#f0f0f0;
+font-weight:bold;
+}
+
+.marked::after{
+content:"◯";
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:red;
+font-size:48px;
+font-weight:bold;
+pointer-events:none;
+}
+
+.button-area{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.hidden{
+    display:none;
+}
+
+#wordPanel{
+    margin-top:30px;
+    text-align:center;
+}
+
+#additionalWords{
+    width:500px;
+    max-width:90%;
+}
